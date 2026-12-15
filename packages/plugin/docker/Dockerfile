@@ -18,8 +18,8 @@
 # match — the plugin compiles against the managed assembly the release ships. See README, "Pinned
 # versions". .github/workflows/swiftlys2.yml does this for each patch release, and
 # .github/workflows/cs2-beta.yml overrides both build arguments with SwiftlyS2's newest beta.
-ARG SWIFTLY_VERSION=1.5.7
-ARG SWIFTLY_SHA256=19844f259608dee4dbe9710198b9c460bc4643f7a6431650fd5f17bc9facb7fe
+ARG SWIFTLY_VERSION=1.5.8
+ARG SWIFTLY_SHA256=839139065465c71d8eac502353ce08d2fcd67add6e37e6e77d24ea57336b953a
 
 # ---------------------------------------------------------------------------------------------
 # Stage 1: build the plugin
