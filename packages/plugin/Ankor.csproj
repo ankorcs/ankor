@@ -37,7 +37,7 @@
   </ItemGroup>
 
   <PropertyGroup>
-    <SwiftlyVersion Condition="'$(SwiftlyVersion)' == ''">1.6.0</SwiftlyVersion>
+    <SwiftlyVersion Condition="'$(SwiftlyVersion)' == ''">1.6.1</SwiftlyVersion>
   </PropertyGroup>
 
   <ItemGroup>
